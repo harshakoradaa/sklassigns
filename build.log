@@ -1,0 +1,35 @@
+
+> sklassigns@0.1.0 build
+> react-scripts build
+
+(node:524) [DEP0176] DeprecationWarning: fs.F_OK is deprecated, use fs.constants.F_OK instead
+(Use `node --trace-deprecation ...` to show where the warning was created)
+Creating an optimized production build...
+Compiled with warnings.
+
+[eslint] 
+src\pages\AIProjects.jsx
+  Line 53:9:  The 'projects' array makes the dependencies of useMemo Hook (at line 245) change on every render. Move it inside the useMemo callback. Alternatively, wrap the initialization of 'projects' in its own useMemo() Hook  react-hooks/exhaustive-deps
+
+Search for the keywords to learn more about each warning.
+To ignore, add // eslint-disable-next-line to the line before.
+
+File sizes after gzip:
+
+  62.65 kB  build\static\js\main.904dab5e.js
+  4.5 kB    build\static\css\main.1af376b9.css
+  1.76 kB   build\static\js\453.7b1c7280.chunk.js
+
+The project was built assuming it is hosted at /.
+You can control this with the homepage field in your package.json.
+
+The build folder is ready to be deployed.
+You may serve it with a static server:
+
+  npm install -g serve
+  serve -s build
+
+Find out more about deployment here:
+
+  https://cra.link/deployment
+
